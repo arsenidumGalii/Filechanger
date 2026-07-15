@@ -5,17 +5,18 @@
 		<title>Filechanger</title>
 		<meta name="description" content="Filechanger with archivation"/>
 		<meta name="viewport" content="width=device-width, initial-scale=1"/>
-		<link href="styles/index.css" rel="stylesheet">
+		<link href="styles/style.css" rel="stylesheet">
 	</head>
 	<body>
 		<header>
 			<div><h1>FILECHANGER</h1></div>
 		</header>
-		<div id="center">
+		<div id="content">
 			<form><input type="file" enctype="multipart/form-data" name="files[]"
- style="visibility: hidden;position: absolute; top:0;left:0;" multiple/>
-			<label for="files[]">Place files here!</label><br>
-			<button name="send">Send</button></form>
+ style="visibility: hidden;position: absolute;" multiple/>
+			<label id="loadpane" for="files[]"><p>Place files here!</p>
+				<img src="#" alt="There was picture!"></label>
+			<button id="send" name="send">Send</button></form>
 		</div>
 		<footer>
 			<p>Ruslan Kuzminsky</p>
