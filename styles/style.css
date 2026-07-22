@@ -60,6 +60,10 @@ form{
 	box-shadow:inset 6px 6px 12px #b8b8b8, 
              inset -6px -6px 12px #ffffff;
 }
+#send:hover{
+        background-color: rgba(30,170,50,0.5);
+}
+
 footer{
 	grid-area: footer;
 	background-color: grey;
