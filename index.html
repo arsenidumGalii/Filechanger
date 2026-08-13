@@ -13,9 +13,11 @@
 		</header>
 		<div id="content">
 			<form>
-			<input type="file" enctype="multipart/form-data" id="file" style="visibility: hidden;position: absolute;" multiple/>
+			<input type="file" enctype="multipart/form-data" id="hiddeninput" style="visibility: hidden;position: absolute;" multiple/>
+			<div id="loadlist"></div>
 			<label id="loadpane" for="files[]"><p>Place files here!</p>
 				<img src="#" alt="There was picture!"></label>
+			<div id="output"></div>			
 			<button id="send">Send</button></form>
 		</div>
 		<footer>
